@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой блог</title>
+    <style>
+        body { font-family: sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; background: #f9f9f9; }
+        header { text-align: center; margin-bottom: 40px; }
+        article { background: white; padding: 20px; margin-bottom: 20px; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+        h2 { margin-top: 0; color: #2c3e50; }
+        .date { color: #7f8c8d; font-size: 0.9em; margin-bottom: 10px; }
+        p { line-height: 1.6; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>мой блог</h1>
+    </header>
+   {% block content %}{% endblock %}
+
+</body>
+</html>
